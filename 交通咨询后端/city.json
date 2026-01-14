@@ -1,0 +1,62 @@
+[
+    {
+        "code": "SD",
+        "id": 1,
+        "name": "山东"
+    },
+    {
+        "code": "SC",
+        "id": 2,
+        "name": "四川"
+    },
+    {
+        "code": "BJ",
+        "id": 3,
+        "name": "北京"
+    },
+    {
+        "code": "GD",
+        "id": 4,
+        "name": "广东"
+    },
+    {
+        "code": "HN",
+        "id": 5,
+        "name": "河南"
+    },
+    {
+        "code": "ZJ",
+        "id": 6,
+        "name": "浙江"
+    },
+    {
+        "code": "SH",
+        "id": 7,
+        "name": "上海"
+    },
+    {
+        "code": "SX",
+        "id": 8,
+        "name": "陕西"
+    },
+    {
+        "code": "HB",
+        "id": 9,
+        "name": "湖北"
+    },
+    {
+        "code": "JS",
+        "id": 10,
+        "name": "江苏"
+    },
+    {
+        "code": "YN",
+        "id": 11,
+        "name": "云南"
+    },
+    {
+        "code": "XJ",
+        "id": 12,
+        "name": "新疆"
+    }
+]
